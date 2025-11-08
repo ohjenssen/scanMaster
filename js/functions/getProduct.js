@@ -1,3 +1,5 @@
+import { createSeeMoreBtn } from "./createSeeMore.js";
+
 export async function getProduct(isBarcode, productInfo){
 
     let url = `https://dk.openfoodfacts.org/api/v0/product/${productInfo}.json`;
@@ -45,6 +47,7 @@ export async function getProduct(isBarcode, productInfo){
                 resultsContainer.appendChild(card);
                 card.classList.add('customCard');
                 card.style.width = '18rem';
+                createSeeMoreBtn(product, card);
             })
         }
         loader.style.display = 'none';
