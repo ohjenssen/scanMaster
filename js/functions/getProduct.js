@@ -32,6 +32,7 @@ export async function getProduct(isBarcode, productInfo){
             resultsContainer.appendChild(card);
             card.classList.add('customCard');
             card.style.width = '18rem';
+            
         } else if(!isBarcode){
             product.products.forEach((product) => {
                 const card = document.createElement('div');

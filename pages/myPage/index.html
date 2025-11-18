@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="utf-8">
+    
+    <title>Food app | My page</title>
+    
+    <meta name="robots" content="All">
+    <meta name="author" content="Udgiver">
+    <meta name="copyright" content="Information om copyright">
+    
+    <link href="../../css/styles.css" rel="stylesheet" type="text/css">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <a href="../../index.html"><img src="../../images/arrow-return-left.svg"></a>
+            <h1 class="title">ScanMaster</h1>
+            <div class="invisible-element"></div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container center-all">
+            <div class="total-daily-calories">
+                <h2>Totale daglige kalorier</h2>
+                <p id="totalCalories"></p>
+            </div>
+        
+
+            <div class="ranges">    
+                <div class="rangesInfo">
+                    <label for="proteinRange" class="form-label">Protein</label>
+                    <p id="proteinGrams"></p>
+                </div>
+                <input type="range" class="form-range" id="proteinRange" name="proteinRange" min="50" max="300">
+            </div>
+            <div class="ranges">    
+                <div class="rangesInfo">
+                    <label for="carbohydratesRange" class="form-label">Karbohydrater</label>
+                    <p id="carbohydratesGrams"></p>
+                </div>
+                <input type="range" class="form-range" id="carbohydratesRange" name="carbohydratesRange" min="50" max="300">
+            </div>
+            <div class="ranges">    
+                <div class="rangesInfo">
+                    <label for="fatRange" class="form-label">Fett</label>
+                    <p id="fatGrams"></p>
+                </div>
+                <input type="range" class="form-range" id="fatRange" name="fatRange" min="50" max="300">
+            </div>
+
+        </div>
+    </main>
+
+    <nav>
+        <!-- Floating Action Button -->
+        <input type="checkbox" id="fab-toggle" name="fab-toggle">
+        <div class="fab-container">
+            <!-- Main FAB Button -->
+            <label for="fab-toggle" class="fab-main">
+                <img class="fab-icon-plus" src="../../images/auto-charge.svg">
+                <img class="fab-icon-close" src="../../images/auto-charge.svg">
+            </label>
+            
+            <!-- Overlay - Clicking this closes the FAB -->
+            <label for="fab-toggle" class="fab-overlay"></label>
+            
+            <!-- Action Buttons -->
+            <div class="fab-actions">
+                <!-- Each label closes the FAB when clicked -->
+                <a href="./pages/myPage/index.html" class="fab-action fab-action-2">
+                    <img src="../../images/person_icon.svg">
+                </a>
+                <label id="start" for="fab-toggle" class="fab-action fab-action-1">
+                    <img src="../../images/scanIcon_1.svg">
+                </label>
+            </div>
+        </div>
+    </nav>
+
+    <script src="../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/index.js" type="module"></script>
+</body>
+</html>
